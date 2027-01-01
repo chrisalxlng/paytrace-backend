@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "playwright": {
+      "command": "vp",
+      "args": [
+        "dlx",
+        "-s",
+        "@playwright/mcp@0.0.83",
+        "--isolated",
+        "--output-dir",
+        ".playwright-mcp"
+      ]
+    }
+  }
+}
